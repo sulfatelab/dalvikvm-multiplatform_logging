@@ -16,12 +16,16 @@
 
 #pragma once
 
-#include <stdatomic.h>
 #include <sys/cdefs.h>
-
 #include <log/log.h>
-
 #include "uio.h"
+
+#ifdef __cplusplus
+#include <atomic>
+using atomic_int = std::atomic_int;
+#else
+#include <stdatomic.h>
+#endif
 
 __BEGIN_DECLS
 

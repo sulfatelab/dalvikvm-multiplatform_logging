@@ -135,7 +135,7 @@ void __android_log_assert(const char* cond, const char* tag, const char* fmt, ..
  * Identifies a specific log buffer for __android_log_buf_write()
  * and __android_log_buf_print().
  */
-typedef enum log_id {
+typedef enum log_id : uint32_t {
   LOG_ID_MIN = 0,
 
   /** The main log buffer. This is the only log buffer available to apps. */
